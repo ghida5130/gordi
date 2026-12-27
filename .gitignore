@@ -5,6 +5,7 @@
 !.env.example
 *.pem
 *.key
+cookies.txt
 
 # Logs and runtime files
 *.log
@@ -127,5 +128,4 @@ $RECYCLE.BIN/
 *.swo
 .#*
 
-cookies.txt
 /exec/DBDump*.sql
